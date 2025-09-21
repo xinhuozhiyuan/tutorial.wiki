@@ -2,7 +2,7 @@
 
 以下是建议的阅读顺序：
 
-[工具推荐](https://github.com/xinhuozhiyuan/tutorial/wiki/Tools-recommend）
+[工具推荐](https://github.com/xinhuozhiyuan/tutorial/wiki/Tools-recommend)
 
 ---
 
